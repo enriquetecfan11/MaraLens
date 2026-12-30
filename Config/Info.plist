@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Mara Lens</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>metaproject</string>
+			</array>
+		</dict>
+	</array>
+	<!-- Configuración del Meta Wearables Device Access Toolkit -->
+	<key>MWDAT</key>
+	<dict>
+		<key>AppLinkURLScheme</key>
+		<string>metaproject://</string>
+		<key>MetaAppID</key>
+		<string>$(META_APP_ID)</string>
+		<key>ClientToken</key>
+		<string>$(CLIENT_TOKEN)</string>
+		<key>TeamID</key>
+		<string>$(DEVELOPMENT_TEAM)</string>
+	</dict>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>processing</string>
+		<string>bluetooth-central</string>
+		<string>bluetooth-peripheral</string>
+		<string>audio</string>
+	</array>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Necesario para conectar con las gafas Meta AI.</string>
+	<key>NSBluetoothPeripheralUsageDescription</key>
+	<string>Necesario para conectar con las gafas Meta AI.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Permite al teléfono encontrar y conectar con tus gafas por Wi-Fi.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_bonjour._tcp</string>
+	</array>
+	<key>NSAccessorySetupKitSupports</key>
+	<array>
+		<string>WiFi</string>
+	</array>
+	<key>WiFiAwareServices</key>
+	<dict>
+		<key>_meta-datax._tcp</key>
+		<dict>
+			<key>Subscribable</key>
+			<dict/>
+		</dict>
+	</dict>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Para guardar las fotos capturadas con tus gafas.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Para grabar audio con el micrófono de tus gafas.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Para transcribir tus grabaciones de audio en el dispositivo.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Para usar la cámara del teléfono como fuente de las gafas simuladas.</string>
+</dict>
+</plist>
