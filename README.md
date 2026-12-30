@@ -1,7 +1,14 @@
 # MaraLens
 
-Aplicación iOS en SwiftUI para wearables Meta, con funciones de cámara, audio, visión y movimiento.
+App para iOS y Meta Wearables, creada con SwiftUI y Meta Wearables Device Access Toolkit.
 
-## Abrir el proyecto
+## Funciones
 
-Abre `MetaProject.xcodeproj` en Xcode, selecciona un simulador o dispositivo y ejecuta el scheme `MetaProject`.
+- Cámara y biblioteca multimedia
+- Grabación y reproducción de audio
+- Transcripción de voz
+- Vistas de visión y movimiento
+
+## Ejecutar
+
+Abre `MetaProject.xcodeproj` en Xcode, selecciona el scheme `MetaProject` y ejecútalo en un simulador o dispositivo.
